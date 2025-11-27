@@ -1,3 +1,4 @@
 export type CreateQuestionResponse = {
-  id: string
+  questionId: string
+  answer: string | null
 }

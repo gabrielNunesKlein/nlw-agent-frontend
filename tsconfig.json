@@ -9,6 +9,7 @@
     }
   ],
   "compilerOptions": {
+    "types": ["node"],
     "strictNullChecks": true,
     "baseUrl": ".",
     "paths": {
